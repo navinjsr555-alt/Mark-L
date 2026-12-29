@@ -1,0 +1,22 @@
+# Local credentials and personal memory
+/config/api_keys.json
+/config/certs/*.key
+/config/certs/*.crt
+/memory/long_term.json
+/.env
+/.env.*
+/.aws/
+
+# Locally generated projects, dependencies, and runtime output
+/projects/
+**/__pycache__/
+*.py[cod]
+node_modules/
+.venv/
+venv/
+*.log
+
+# Local editor and build output
+.vscode/
+dist/
+build/
